@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Políticas de Privacidade do COGITARI - Portal de notícias sobre Automação, Inteligência Artificial e Marketing Digital.">
+    <meta name="robots" content="noindex, nofollow">
+    
+    <title>Políticas de Privacidade - COGITARI</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            font-family: 'Outfit', sans-serif;
+        }
+        
+        body {
+            background-color: #020511;
+            overflow-x: hidden;
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #020511;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #2F80ED 0%, #7B42F6 100%);
+            border-radius: 10px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, #3d8fff 0%, #8f5aff 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #2F80ED 0%, #7B42F6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .gradient-border {
+            background: linear-gradient(90deg, #2F80ED 0%, #7B42F6 100%);
+            height: 2px;
+        }
+        
+        .glass-card {
+            background: rgba(5, 10, 37, 0.7);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .glass-header {
+            background: rgba(5, 10, 37, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .orb {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(120px);
+            opacity: 0.25;
+            z-index: 0;
+            pointer-events: none;
+        }
+        
+        .orb-1 {
+            width: 600px;
+            height: 600px;
+            background: linear-gradient(90deg, #2F80ED 0%, #7B42F6 100%);
+            top: -200px;
+            right: -100px;
+        }
+        
+        .orb-2 {
+            width: 500px;
+            height: 500px;
+            background: linear-gradient(135deg, #7B42F6 0%, #2F80ED 100%);
+            top: 50%;
+            left: -200px;
+        }
+        
+        .orb-3 {
+            width: 550px;
+            height: 550px;
+            background: linear-gradient(45deg, #2F80ED 0%, #7B42F6 100%);
+            bottom: -150px;
+            right: 10%;
+        }
+        
+        .nav-link {
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-left: 2px solid transparent;
+        }
+        
+        .nav-link:hover {
+            color: #FFFFFF;
+            border-left-color: #2F80ED;
+            background: rgba(47, 128, 237, 0.1);
+        }
+        
+        .nav-link.active {
+            color: #FFFFFF;
+            border-left-color: #7B42F6;
+            background: rgba(123, 66, 246, 0.15);
+        }
+        
+        .content-section {
+            scroll-margin-top: 2rem;
+        }
+        
+        .ghost-button {
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .ghost-button:hover {
+            border-color: rgba(47, 128, 237, 0.6);
+            background: rgba(47, 128, 237, 0.1);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="text-slate-200">
+    
+    <!-- Background Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    
+    <!-- Header -->
+    <header class="glass-header fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-3xl font-bold gradient-text">COGITARI</div>
+                
+                <a href="index.html" class="ghost-button px-6 py-2 rounded-full text-slate-200 hover:text-white font-medium flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+                    </svg>
+                    Voltar para Home
+                </a>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-12 px-6">
+        <div class="container mx-auto max-w-6xl relative z-10 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold text-white mb-4">
+                Políticas de Privacidade
+            </h1>
+            <p class="text-slate-400 text-lg mb-8">
+                Última atualização: Novembro 2025
+            </p>
+            <div class="gradient-border max-w-md mx-auto"></div>
+        </div>
+    </section>
+    
+    <!-- Main Content -->
+    <section class="relative py-12 px-6 pb-20">
+        <div class="container mx-auto max-w-6xl relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+                
+                <!-- Sidebar Navigation (Sticky) -->
+                <aside class="lg:col-span-1">
+                    <div class="glass-card rounded-2xl p-6 sticky top-24">
+                        <h3 class="text-white font-bold mb-6 text-lg">Navegação Rápida</h3>
+                        <nav class="space-y-2">
+                            <a href="#coleta" class="nav-link block text-slate-300 text-sm rounded-lg">
+                                1. Coleta de Dados
+                            </a>
+                            <a href="#cookies" class="nav-link block text-slate-300 text-sm rounded-lg">
+                                2. Uso de Cookies
+                            </a>
+                            <a href="#utilizacao" class="nav-link block text-slate-300 text-sm rounded-lg">
+                                3. Utilização dos Dados
+                            </a>
+                            <a href="#compartilhamento" class="nav-link block text-slate-300 text-sm rounded-lg">
+                                4. Compartilhamento
+                            </a>
+                            <a href="#seguranca" class="nav-link block text-slate-300 text-sm rounded-lg">
+                                5. Segurança
+                            </a>
+                            <a href="#direitos" class="nav-link block text-slate-300 text-sm rounded-lg">
+                                6. Seus Direitos
+                            </a>
+                            <a href="#menores" class="nav-link block text-slate-300 text-sm rounded-lg">
+                                7. Menores de Idade
+                            </a>
+                            <a href="#alteracoes" class="nav-link block text-slate-300 text-sm rounded-lg">
+                                8. Alterações
+                            </a>
+                            <a href="#contato" class="nav-link block text-slate-300 text-sm rounded-lg">
+                                9. Contato
+                            </a>
+                        </nav>
+                    </div>
+                </aside>
+                
+                <!-- Content Column -->
+                <div class="lg:col-span-3">
+                    <div class="glass-card rounded-3xl p-8 md:p-12">
+                        
+                        <!-- Introduction -->
+                        <div class="mb-12">
+                            <p class="text-slate-300 leading-relaxed mb-6">
+                                Bem-vindo à página de Políticas de Privacidade do <span class="text-white font-semibold">COGITARI</span>. Sua privacidade é extremamente importante para nós. Esta política descreve como coletamos, usamos, armazenamos e protegemos suas informações pessoais quando você visita nosso portal de notícias sobre Automação, Inteligência Artificial e Marketing Digital.
+                            </p>
+                            <p class="text-slate-300 leading-relaxed">
+                                Ao utilizar nosso site, você concorda com a coleta e uso de informações de acordo com esta política. Caso não concorde com qualquer parte desta política, recomendamos que não utilize nossos serviços.
+                            </p>
+                        </div>
+                        
+                        <!-- Section 1 -->
+                        <div id="coleta" class="content-section mb-12">
+                            <h2 class="text-3xl font-bold text-white mb-6">1. Coleta de Dados Pessoais</h2>
+                            <p class="text-slate-300 leading-relaxed mb-4">
+                                Coletamos diferentes tipos de informações para fornecer e melhorar nossos serviços. As informações podem ser coletadas de forma direta (quando você nos fornece) ou indireta (através de tecnologias de rastreamento).
+                            </p>
+                            <h3 class="text-xl font-semibold text-white mb-3 mt-6">Dados Fornecidos por Você</h3>
+                            <p class="text-slate-300 leading-relaxed mb-4">
+                                Quando você se inscreve em nossa newsletter, cria uma conta, envia comentários ou entra em contato conosco, podemos coletar informações como: nome completo, endereço de e-mail, preferências de comunicação, e outras informações que você optar por nos fornecer voluntariamente.
+                            </p>
+                            <h3 class="text-xl font-semibold text-white mb-3 mt-6">Dados Coletados Automaticamente</h3>
+                            <p class="text-slate-300 leading-relaxed">
+                                Ao navegar em nosso site, coletamos automaticamente informações sobre seu dispositivo e como você interage com nosso conteúdo. Isso inclui: endereço IP, tipo de navegador, sistema operacional, páginas visualizadas, tempo de permanência, links clicados, e dados de referência (site de origem).
+                            </p>
+                        </div>
+                        
+                        <!-- Section 2 -->
+                        <div id="cookies" class="content-section mb-12">
+                            <h2 class="text-3xl font-bold text-white mb-6">2. Uso de Cookies e Tecnologias Similares</h2>
+                            <p class="text-slate-300 leading-relaxed mb-4">
+                                Utilizamos cookies e tecnologias similares (web beacons, pixels, tags) para melhorar sua experiência de navegação, personalizar conteúdo, analisar tráfego e exibir anúncios relevantes.
+                            </p>
+                            <h3 class="text-xl font-semibold text-white mb-3 mt-6">Tipos de Cookies Utilizados</h3>
+                            <ul class="space-y-3 mb-4">
+                                <li class="text-slate-300 leading-relaxed pl-6 border-l-2 border-blue-500/30">
+                                    <strong class="text-white">Cookies Essenciais:</strong> Necessários para o funcionamento básico do site, como autenticação e segurança.
+                                </li>
+                                <li class="text-slate-300 leading-relaxed pl-6 border-l-2 border-purple-500/30">
+                                    <strong class="text-white">Cookies de Performance:</strong> Coletam informações sobre como os visitantes usam o site para melhorar seu desempenho.
+                                </li>
+                                <li class="text-slate-300 leading-relaxed pl-6 border-l-2 border-blue-500/30">
+                                    <strong class="text-white">Cookies de Funcionalidade:</strong> Permitem lembrar suas preferências e personalizar sua experiência.
+                                </li>
+                                <li class="text-slate-300 leading-relaxed pl-6 border-l-2 border-purple-500/30">
+                                    <strong class="text-white">Cookies de Marketing:</strong> Utilizados para exibir anúncios relevantes e medir a eficácia de campanhas publicitárias.
+                                </li>
+                            </ul>
+                            <p class="text-slate-300 leading-relaxed">
+                                Você pode controlar e gerenciar cookies através das configurações do seu navegador. Note que a desativação de certos cookies pode afetar a funcionalidade do site.
+                            </p>
+                        </div>
+                        
+                        <!-- Section 3 -->
+                        <div id="utilizacao" class="content-section mb-12">
+                            <h2 class="text-3xl font-bold text-white mb-6">3. Utilização dos Dados Coletados</h2>
+                            <p class="text-slate-300 leading-relaxed mb-4">
+                                Utilizamos as informações coletadas para diversos propósitos, sempre visando melhorar sua experiência e fornecer serviços de qualidade:
+                            </p>
+                            <div class="space-y-4">
+                                <div class="bg-white/5 rounded-xl p-5 border border-white/10">
+                                    <h4 class="text-white font-semibold mb-2">Fornecimento de Serviços</h4>
+                                    <p class="text-slate-300 text-sm leading-relaxed">
+                                        Processar suas solicitações, entregar conteúdo personalizado, gerenciar sua conta e enviar newsletters quando solicitado.
+                                    </p>
+                                </div>
+                                <div class="bg-white/5 rounded-xl p-5 border border-white/10">
+                                    <h4 class="text-white font-semibold mb-2">Melhorias e Análises</h4>
+                                    <p class="text-slate-300 text-sm leading-relaxed">
+                                        Analisar padrões de uso, entender preferências dos usuários, testar novos recursos e otimizar o desempenho do site.
+                                    </p>
+                                </div>
+                                <div class="bg-white/5 rounded-xl p-5 border border-white/10">
+                                    <h4 class="text-white font-semibold mb-2">Comunicação</h4>
+                                    <p class="text-slate-300 text-sm leading-relaxed">
+                                        Responder dúvidas, enviar atualizações importantes, notificar sobre mudanças nas políticas e enviar conteúdo promocional (com seu consentimento).
+                                    </p>
+                                </div>
+                                <div class="bg-white/5 rounded-xl p-5 border border-white/10">
+                                    <h4 class="text-white font-semibold mb-2">Publicidade Direcionada</h4>
+                                    <p class="text-slate-300 text-sm leading-relaxed">
+                                        Exibir anúncios relevantes baseados em seus interesses e comportamento de navegação, através de parceiros publicitários.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Section 4 -->
+                        <div id="compartilhamento" class="content-section mb-12">
+                            <h2 class="text-3xl font-bold text-white mb-6">4. Compartilhamento de Informações</h2>
+                            <p class="text-slate-300 leading-relaxed mb-4">
+                                Não vendemos, alugamos ou comercializamos suas informações pessoais para terceiros. No entanto, podemos compartilhar seus dados nas seguintes circunstâncias:
+                            </p>
+                            <p class="text-slate-300 leading-relaxed mb-3">
+                                <strong class="text-white">Prestadores de Serviços:</strong> Compartilhamos dados com empresas terceirizadas que nos auxiliam na operação do site (hospedagem, análise de dados, e-mail marketing, processamento de pagamentos). Estes prestadores estão contratualmente obrigados a proteger suas informações.
+                            </p>
+                            <p class="text-slate-300 leading-relaxed mb-3">
+                                <strong class="text-white">Parceiros Publicitários:</strong> Trabalhamos com redes de publicidade (como Google AdSense) que podem coletar informações sobre sua navegação para exibir anúncios personalizados.
+                            </p>
+                            <p class="text-slate-300 leading-relaxed mb-3">
+                                <strong class="text-white">Exigências Legais:</strong> Podemos divulgar informações quando exigido por lei, ordem judicial, ou para proteger nossos direitos, propriedade e segurança.
+                            </p>
+                            <p class="text-slate-300 leading-relaxed">
+                                <strong class="text-white">Transferências Empresariais:</strong> Em caso de fusão, aquisição ou venda de ativos, suas informações podem ser transferidas para a nova entidade.
+                            </p>
+                        </div>
+                        
+                        <!-- Section 5 -->
+                        <div id="seguranca" class="content-section mb-12">
+                            <h2 class="text-3xl font-bold text-white mb-6">5. Segurança dos Dados</h2>
+                            <p class="text-slate-300 leading-relaxed mb-4">
+                                Levamos a segurança das suas informações muito a sério. Implementamos medidas técnicas e organizacionais adequadas para proteger seus dados pessoais contra acesso não autorizado, alteração, divulgação ou destruição.
+                            </p>
+                            <p class="text-slate-300 leading-relaxed mb-4">
+                                Nossas medidas de segurança incluem: criptografia de dados em trânsito (SSL/TLS), controles de acesso rigorosos, monitoramento constante de atividades suspeitas, backups regulares e treinamento de equipe em práticas de segurança.
+                            </p>
+                            <p class="text-slate-300 leading-relaxed">
+                                Embora nos esforcemos para proteger suas informações, nenhum método de transmissão pela internet ou armazenamento eletrônico é 100% seguro. Não podemos garantir segurança absoluta, mas trabalhamos continuamente para minimizar riscos.
+                            </p>
+                        </div>
+                        
+                        <!-- Section 6 -->
+                        <div id="direitos" class="content-section mb-12">
+                            <h2 class="text-3xl font-bold text-white mb-6">6. Seus Direitos (LGPD/GDPR)</h2>
+                            <p class="text-slate-300 leading-relaxed mb-4">
+                                Em conformidade com a Lei Geral de Proteção de Dados (LGPD) no Brasil e o Regulamento Geral sobre a Proteção de Dados (GDPR) na Europa, você possui os seguintes direitos sobre seus dados pessoais:
+                            </p>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                                <div class="bg-gradient-to-br from-blue-500/10 to-purple-500/10 rounded-xl p-5 border border-white/10">
+                                    <h4 class="text-white font-semibold mb-2 flex items-center gap-2">
+                                        <span class="text-blue-400">→</span> Acesso
+                                    </h4>
+                                    <p class="text-slate-300 text-sm leading-relaxed">
+                                        Solicitar cópias dos dados pessoais que mantemos sobre você.
+                                    </p>
+                                </div>
+                                <div class="bg-gradient-to-br from-purple-500/10 to-blue-500/10 rounded-xl p-5 border border-white/10">
+                                    <h4 class="text-white font-semibold mb-2 flex items-center gap-2">
+                                        <span class="text-purple-400">→</span> Retificação
+                                    </h4>
+                                    <p class="text-slate-300 text-sm leading-relaxed">
+                                        Corrigir dados imprecisos ou incompletos.
+                                    </p>
+                                </div>
+                                <div class="bg-gradient-to-br from-blue-500/10 to-purple-500/10 rounded-xl p-5 border border-white/10">
+                                    <h4 class="text-white font-semibold mb-2 flex items-center gap-2">
+                                        <span class="text-blue-400">→</span> Exclusão
+                                    </h4>
+                                    <p class="text-slate-300 text-sm leading-relaxed">
+                                        Solicitar a exclusão dos seus dados pessoais.
+                                    </p>
+                                </div>
+                                <div class="bg-gradient-to-br from-purple-500/10 to-blue-500/10 rounded-xl p-5 border border-white/10">
+                                    <h4 class="text-white font-semibold mb-2 flex items-center gap-2">
+                                        <span class="text-purple-400">→</span> Portabilidade
+                                    </h4>
+                                    <p class="text-slate-300 text-sm leading-relaxed">
+                                        Receber seus dados em formato estruturado.
+                                    </p>
+                                </div>
+                                <div class="bg-gradient-to-br from-blue-500/10 to-purple-500/10 rounded-xl p-5 border border-white/10">
+                                    <h4 class="text-white font-semibold mb-2 flex items-center gap-2">
+                                        <span class="text-blue-400">→</span> Oposição
+                                    </h4>
+                                    <p class="text-slate-300 text-sm leading-relaxed">
+                                        Opor-se ao processamento para fins de marketing.
+                                    </p>
+                                </div>
+                                <div class="bg-gradient-to-br from-purple-500/10 to-blue-500/10 rounded-xl p-5 border border-white/10">
+                                    <h4 class="text-white font-semibold mb-2 flex items-center gap-2">
+                                        <span class="text-purple-400">→</span> Revogação
+                                    </h4>
+                                    <p class="text-slate-300 text-sm leading-relaxed">
+                                        Retirar consentimento a qualquer momento.
+                                    </p>
+                                </div>
+                            </div>
+                            <p class="text-slate-300 leading-relaxed">
+                                Para exercer qualquer um desses direitos, entre em contato conosco através do e-mail: <span class="text-blue-400">privacidade@cogitari.com.br</span>
+                            </p>
+                        </div>
+                        
+                        <!-- Section 7 -->
+                        <div id="menores" class="content-section mb-12">
+                            <h2 class="text-3xl font-bold text-white mb-6">7. Proteção de Menores de Idade</h2>
+                            <p class="text-slate-300 leading-relaxed mb-4">
+                                Nosso site não é direcionado a menores de 18 anos. Não coletamos intencionalmente informações pessoais de crianças ou adolescentes sem o consentimento dos pais ou responsáveis legais.
+                            </p>
+                            <p class="text-slate-300 leading-relaxed">
+                                Se você é pai ou responsável e acredita que seu filho nos forneceu informações pessoais, entre em contato conosco imediatamente para que possamos tomar as medidas apropriadas para remover essas informações de nossos sistemas.
+                            </p>
+                        </div>
+                        
+                        <!-- Section 8 -->
+                        <div id="alteracoes" class="content-section mb-12">
+                            <h2 class="text-3xl font-bold text-white mb-6">8. Alterações nesta Política</h2>
+                            <p class="text-slate-300 leading-relaxed mb-4">
+                                Podemos atualizar nossa Política de Privacidade periodicamente para refletir mudanças em nossas práticas, tecnologias ou requisitos legais. Notificaremos você sobre quaisquer alterações significativas publicando a nova política nesta página e atualizando a data de "Última atualização" no topo.
+                            </p>
+                            <p class="text-slate-300 leading-relaxed">
+                                Recomendamos que você revise esta política regularmente para se manter informado sobre como protegemos suas informações. O uso continuado do site após alterações constitui sua aceitação das mudanças.
+                            </p>
+                        </div>
+                        
+                        <!-- Section 9 -->
+                        <div id="contato" class="content-section mb-8">
+                            <h2 class="text-3xl font-bold text-white mb-6">9. Entre em Contato</h2>
+                            <p class="text-slate-300 leading-relaxed mb-6">
+                                Se você tiver dúvidas, preocupações ou solicitações relacionadas a esta Política de Privacidade ou ao tratamento de seus dados pessoais, não hesite em entrar em contato conosco:
+                            </p>
+                            <div class="bg-gradient-to-br from-blue-500/10 to-purple-500/10 rounded-2xl p-8 border border-white/20">
+                                <h3 class="text-white font-semibold text-xl mb-4">Informações de Contato</h3>
+                                <div class="space-y-3">
+                                    <p class="text-slate-300 leading-relaxed">
+                                        <strong class="text-white">E-mail:</strong> privacidade@cogitari.com.br
+                                    </p>
+                                    <p class="text-slate-300 leading-relaxed">
+                                        <strong class="text-white">Encarregado de Dados (DPO):</strong> dpo@cogitari.com.br
+                                    </p>
+                                    <p class="text-slate-300 leading-relaxed">
+                                        <strong class="text-white">Endereço:</strong> Av. Tecnologia Digital, 1000 - São Paulo, SP
+                                    </p>
+                                    <p class="text-slate-300 leading-relaxed">
+                                        <strong class="text-white">Telefone:</strong> +55 (11) 1234-5678
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Bottom CTA -->
+                        <div class="mt-12 pt-8 border-t border-white/10 text-center">
+                            <p class="text-slate-400 mb-6">
+                                Agradecemos por confiar no COGITARI. Seu direito à privacidade é nossa prioridade.
+                            </p>
+                            <a href="index.html" class="inline-flex items-center gap-2 px-8 py-3 bg-gradient-to-r from-blue-500 to-purple-600 text-white rounded-full font-medium hover:opacity-90 transition">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+                                </svg>
+                                Voltar para a Home
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="relative bg-[#050A25] py-8 px-6">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center">
+                <div class="text-2xl font-bold gradient-text mb-4">COGITARI</div>
+                <p class="text-slate-500 text-sm">
+                    © 2025 COGITARI. Todos os direitos reservados.
+                </p>
+                <div class="mt-4 space-x-4 text-sm">
+                    <a href="privacy.html" class="text-slate-400 hover:text-white transition">Privacidade</a>
+                    <span class="text-slate-600">|</span>
